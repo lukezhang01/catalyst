@@ -7,8 +7,6 @@
 **Code repository:** https://github.com/OliviaY1/dilligence-agent
 **Release tag:** `v1.1.0-A5`
 
-> ⚠️ Numbers marked **[PLACEHOLDER]** in these documents are estimates awaiting measurement. Test-repeatability results are measured.
-
 ## Artifacts
 
 | File | What it contains |

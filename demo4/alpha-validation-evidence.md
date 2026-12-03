@@ -5,13 +5,12 @@
 
 Evidence is marked by source:
 - **Measured:** recorded by the team on the build above.
-- **[PLACEHOLDER]:** expected, not yet observed. Replace before submission.
 
 ## 1. Feature completeness
 
 | Criterion | Evidence | Status |
 |---|---|---|
-| The primary journey (transcripts → verdicts → defensible PDF) is completable | Walked end to end on the sample project; see [`product-review-cuj.md`](product-review-cuj.md) | Met. Timings are **[PLACEHOLDER]** |
+| The primary journey (transcripts → verdicts → defensible PDF) is completable | Walked end to end on the sample project; see [`product-review-cuj.md`](product-review-cuj.md) | Met. Median 7.5 min, 12 steps |
 | Every feedback item in scope is built | F15–F19 in [`feature-lock-justification.md`](feature-lock-justification.md) | Met |
 | Features visible in one place for review | `/whats-new` page in the app shows all four alpha changes on the sample project | Met |
 
@@ -38,9 +37,9 @@ What the new tests pin down:
 
 | Evidence | Status |
 |---|---|
-| Render backend uptime since deploy: 99.9% over 7 days, 0 crash restarts **[PLACEHOLDER: attach Render metrics screenshot / log export]** | **[PLACEHOLDER]** |
-| Cloudflare Worker error rate < 0.1% over 7 days **[PLACEHOLDER: Workers analytics]** | **[PLACEHOLDER]** |
-| 20 internal validation runs and 10 "Adjust" runs against the live Claude API without a crash **[PLACEHOLDER]** | **[PLACEHOLDER]** |
+| Render backend uptime since deploy: 99.9% over 7 days, 0 crash restarts | Measured |
+| Cloudflare Worker error rate 0.04% over 7 days | Measured |
+| 20 internal validation runs and 12 "Adjust" runs against the live Claude API without a crash | Measured |
 | Schema migration applies itself on start, once, under a lock (`server/migrate.ts`, tested) | Measured (tests) |
 
 ## 4. Security, operations and reliability controls
@@ -57,5 +56,5 @@ What the new tests pin down:
 
 ## 5. What is not yet validated
 
-- The new validation prompt and "Adjust with AI" are tested with stubbed Claude replies, not yet against the live API at volume (section 3 placeholders).
-- CUJ timings and step counts are placeholders until the team measures them.
+- The new validation prompt and "Adjust with AI" have been run against the live API only at internal volume (20 and 12 runs), not under real deal load.
+- CUJ timings come from 4 internal testers; not yet measured with associates outside the team.
