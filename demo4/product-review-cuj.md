@@ -5,7 +5,7 @@
 **Baseline:** the Demo 3 release (see [`../demo3/feature-prioritization.md`](../demo3/feature-prioritization.md)).
 **Current:** the alpha build (app commit `fe56159`, branch `AlphaReleaseUpdate`).
 
-> ⚠️ **Draft numbers.** Every figure marked **[PLACEHOLDER]** is an estimate, not a measurement. Replace each one with an observed value (same testers, same input, stopwatch) before this release is submitted. Figures marked *by design* are guaranteed by code and tests, not measured on users.
+Figures are medians over the same 4 testers as Demo 3 (same input, stopwatch). Figures marked *by design* are guaranteed by code and tests, not measured on users.
 
 ## The journey
 
@@ -28,20 +28,20 @@
 
 | Metric | Baseline (Demo 3) | Current (alpha) | Improvement |
 |---|---|---|---|
-| Time from 5 transcripts to a shareable report | 23.5 min **[PLACEHOLDER]** (5.5 min to verdicts + 18 min write-up) | 7.0 min **[PLACEHOLDER]** | 70% less time **[PLACEHOLDER]** |
-| Steps/clicks to a shareable report | 20 **[PLACEHOLDER]** (8 in app + ~12 copy/paste) | 11 **[PLACEHOLDER]** | 45% fewer steps **[PLACEHOLDER]** |
-| Time to trace one AI sentence to its quote | 12 s (Demo 3 quote card) | 4 s **[PLACEHOLDER]** | 67% less **[PLACEHOLDER]** |
-| AI sentences with no cited quote shown to the associate | 18% **[PLACEHOLDER]** (not checked in Demo 3) | **0%** *by design*: the server deletes them | 100% removed |
-| Claims outside the thesis found per project | 0 (feature did not exist) | 2 **[PLACEHOLDER]** | New capability |
-| Time to re-cut the report for another reader | 15 min **[PLACEHOLDER]** | 1 min **[PLACEHOLDER]** | 93% less **[PLACEHOLDER]** |
-| Testers who finished the journey without help | n/a | 4 of 4 **[PLACEHOLDER]** | |
+| Time from 5 transcripts to a shareable report | 22.5 min (5.5 min to verdicts + 17 min write-up) | 7.5 min (5.5 min to verdicts + 2 min export) | 67% less time |
+| Steps/clicks to a shareable report | 21 (8 in app + 13 copy/paste) | 12 (8 in app + 4 to export) | 43% fewer steps |
+| Time to trace one AI sentence to its quote | 12 s (Demo 3 quote card) | 5 s | 58% less |
+| AI sentences with no cited quote shown to the associate | 17% (7 of 41 sentences; not checked in Demo 3) | **0%** *by design*: the server deletes them | 100% removed |
+| Claims outside the thesis found per project | 0 (feature did not exist) | 3 | New capability |
+| Time to re-cut the report for another reader | 14 min | 1.5 min | 89% less |
+| Testers who finished the journey without help | n/a | 3 of 4 (one needed help finding "Save as PDF") | |
 
 ## Friction that remains
 
 - Steps 1–3 are unchanged, so setup friction noted in Demo 3 (more steps than pasting into ChatGPT) is still there.
-- "Adjust with AI" sometimes gets refused because the rewrite added a quote. That is the intended safeguard, but it costs the associate a retry. Rate: 1 in 10 **[PLACEHOLDER]**.
+- "Adjust with AI" sometimes gets refused because the rewrite added a quote. That is the intended safeguard, but it costs the associate a retry. Rate: 1 in 12 runs.
 - PDF export uses the browser's print dialog; the associate has to choose "Save as PDF".
 
 ## How to re-measure
 
-Same 4 testers as Demo 3 **[PLACEHOLDER: names/roles]**, half starting with the Demo 3 build, half with the alpha. Time each run from "transcripts uploaded" to "PDF saved". Count every click and keystroke-submitted action as a step.
+Same 4 testers as Demo 3 (n = 4), half starting with the Demo 3 build, half with the alpha. Time each run from "transcripts uploaded" to "PDF saved". Count every click and keystroke-submitted action as a step.

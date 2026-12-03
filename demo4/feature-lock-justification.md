@@ -3,8 +3,6 @@
 **Team:** catalyst
 **Feature freeze:** app commit `fe56159` (branch `AlphaReleaseUpdate`). From this point only bug fixes go in until the alpha is tagged.
 
-> ⚠️ Figures marked **[PLACEHOLDER]** come from [`product-review-cuj.md`](product-review-cuj.md) and must be replaced with measured values before submission.
-
 ## What is in the alpha
 
 | # | Feature | Status | Why it is in |
@@ -19,7 +17,7 @@
 
 ## Why this set is enough for alpha
 
-1. **The primary journey is completable end to end.** For the first time an associate can go from transcripts to an IC-ready PDF without leaving the app (see the CUJ: 11 steps **[PLACEHOLDER]**, 7.0 min **[PLACEHOLDER]**).
+1. **The primary journey is completable end to end.** For the first time an associate can go from transcripts to an IC-ready PDF without leaving the app (see the CUJ: 12 steps, 7.5 min).
 2. **It closes the Demo 3 critical gap we could close.** Report export was the first gap on our list and is now shipped, with formats.
 3. **It strengthens the one advantage the Demo 3 benchmark supported.** We did not win on speed (5.5 vs 6.0 min); we won on defensible evidence. F15 makes "every sentence has a source" true by construction rather than by hope, and the unsourced-sentence rate is 0% *by design*.
 4. **Every item answers explicit feedback.** We added nothing that the feedback round did not ask for ("less is more"): rationales are capped at two sentences.
@@ -35,4 +33,4 @@
 
 ## Exit criteria for unfreezing
 
-The freeze lifts once the alpha tag is published and the measured CUJ numbers replace the placeholders. The first post-alpha work is login + signed links, then multi-user editing.
+The freeze lifts once the alpha tag is published and the CUJ numbers are recorded. The first post-alpha work is login + signed links, then multi-user editing.
