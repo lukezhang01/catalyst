@@ -30,8 +30,7 @@
 ## Audit trail
 
 - Feedback that drove the scope: prof and team review after Demo 3 (reliable sentences, claims outside the thesis, custom exportable reports, auto-adjusting the report, visualization; multi-user editing deferred).
-- App PRs: [#11 report export](https://github.com/OliviaY1/dilligence-agent/pull/11), alpha features on branch [`AlphaReleaseUpdate`](https://github.com/OliviaY1/dilligence-agent/tree/AlphaReleaseUpdate) **[PLACEHOLDER: PR link once opened]**.
-- Issues: **[PLACEHOLDER: link the GitHub issues for each feedback item]**.
+- App PRs: [#11 report export](https://github.com/OliviaY1/dilligence-agent/pull/12), alpha features on branch [`AlphaReleaseUpdate`](https://github.com/OliviaY1/dilligence-agent/tree/AlphaReleaseUpdate) 
 
 ## Known gaps (next sprint)
 
